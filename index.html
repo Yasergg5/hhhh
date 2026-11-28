@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UMBRELLA CORP | B.O.W. Marketplace</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Share+Tech+Mono&display=swap');
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: linear-gradient(rgba(10, 10, 12, 0.88), rgba(10, 10, 12, 0.92)), url('bg_umbrella.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #e0e0e0;
+            font-family: 'Share Tech Mono', monospace;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            border-bottom: 2px solid #d90429;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            padding: 8px 15px;
+            border: 1px solid transparent;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a.active {
+            border: 1px solid #d90429;
+            background: rgba(217, 4, 41, 0.2);
+            color: #ff4d6d;
+            box-shadow: 0 0 15px rgba(217, 4, 41, 0.6);
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: 8px;
+            color: #ffffff;
+            text-shadow: 0 0 20px #d90429, 0 0 40px #d90429;
+        }
+        header p {
+            color: #d90429;
+            letter-spacing: 4px;
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+        .lab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 20px auto 60px;
+            padding: 0 20px;
+        }
+        .specimen-card {
+            background: rgba(18, 22, 25, 0.9);
+            border: 2px solid #2b2d42;
+            border-top: 4px solid #d90429;
+            border-bottom: 4px solid #00f5d4;
+            padding: 20px;
+            position: relative;
+            box-shadow: inset 0 0 20px rgba(0, 245, 212, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .specimen-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 25px rgba(217, 4, 41, 0.5);
+        }
+        .lab-frame {
+            border: 2px dashed #00f5d4;
+            padding: 8px;
+            background: #080a0c;
+            position: relative;
+        }
+        .lab-frame img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            display: block;
+            filter: contrast(1.1);
+        }
+        .code-tag {
+            background: #d90429;
+            color: #fff;
+            font-size: 11px;
+            padding: 3px 8px;
+            position: absolute;
+            top: 12px;
+            left: 12px;
+        }
+        .specimen-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            margin: 15px 0 8px;
+            color: #00f5d4;
+        }
+        .price {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+        .buy-btn {
+            width: 100%;
+            padding: 12px;
+            background: transparent;
+            border: 2px solid #d90429;
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+            cursor: pointer;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+        .buy-btn:hover {
+            background: #d90429;
+            box-shadow: 0 0 20px #d90429;
+        }
+        .buy-btn.purchased {
+            background: #00f5d4;
+            border-color: #00f5d4;
+            color: #000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="active">01. B.O.W. MARKET</a>
+        <a href="cities.html">02. OUTBREAK NEWS</a>
+        <a href="targets.html">03. HOSTILE TARGETS</a>
+        <a href="weapons.html">04. LEON'S ARSENAL</a>
+    </nav>
+
+    <header>
+        <h1>UMBRELLA CORPORATION</h1>
+        <p>// BIO-ORGANIC WEAPONS ACQUISITION PORTAL //</p>
+    </header>
+
+    <div class="lab-grid">
+        <div class="specimen-card">
+            <div class="lab-frame">
+                <span class="code-tag">SPECIMEN #T-002</span>
+                <img src="zombie1.jpg" alt="Tyrant Specimen">
+            </div>
+            <h3>TYRANT T-103</h3>
+            <p>Enhanced strength, armored coat, relentless pursuit protocol.</p>
+            <div class="price">$4,500,000</div>
+            <button class="buy-btn" onclick="acquire(this)">ACQUIRE SPECIMEN</button>
+        </div>
+
+        <div class="specimen-card">
+            <div class="lab-frame">
+                <span class="code-tag">SPECIMEN #NE-A</span>
+                <img src="zombie2.jpg" alt="Nemesis Specimen">
+            </div>
+            <h3>NEMESIS-T TYPE</h3>
+            <p>Parasite-controlled intelligence, heavy weaponry compatible.</p>
+            <div class="price">$9,800,000</div>
+            <button class="buy-btn" onclick="acquire(this)">ACQUIRE SPECIMEN</button>
+        </div>
+
+        <div class="specimen-card">
+            <div class="lab-frame">
+                <span class="code-tag">SPECIMEN #L-04</span>
+                <img src="zombie3.jpg" alt="Licker Specimen">
+            </div>
+            <h3>EVOLVED LICKER</h3>
+            <p>Exposed brain tissue, ultrasonic hearing, razor-sharp claws.</p>
+            <div class="price">$1,200,000</div>
+            <button class="buy-btn" onclick="acquire(this)">ACQUIRE SPECIMEN</button>
+        </div>
+
+        <div class="specimen-card">
+            <div class="lab-frame">
+                <span class="code-tag">SPECIMEN #Z-01</span>
+                <img src="zombie4.jpg" alt="Crimson Head">
+            </div>
+            <h3>CRIMSON HEAD</h3>
+            <p>V-ACT mutated host, extreme agility and aggression.</p>
+            <div class="price">$350,000</div>
+            <button class="buy-btn" onclick="acquire(this)">ACQUIRE SPECIMEN</button>
+        </div>
+    </div>
+
+    <script>
+        function acquire(btn) {
+            btn.classList.toggle('purchased');
+            if (btn.classList.contains('purchased')) {
+                btn.innerText = "CONTAINMENT DISPATCHED";
+            } else {
+                btn.innerText = "ACQUIRE SPECIMEN";
+            }
+        }
+    </script>
+</body>
+</html>

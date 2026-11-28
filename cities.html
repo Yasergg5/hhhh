@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GLOBAL BIOHAZARD NEWS | Outbreak Zones</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto+Mono:wght@400;700&display=swap');
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: linear-gradient(rgba(12, 12, 14, 0.85), rgba(12, 12, 14, 0.92)), url('bg_news.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #f1f1f1;
+            font-family: 'Roboto Mono', monospace;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            border-bottom: 2px solid #d90429;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            padding: 8px 15px;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a.active {
+            border: 1px solid #d90429;
+            background: rgba(217, 4, 41, 0.2);
+            color: #ff4d6d;
+        }
+        .news-ticker {
+            background: #d90429;
+            color: #fff;
+            padding: 8px 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-align: center;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8rem;
+            letter-spacing: 4px;
+            border-bottom: 2px solid #555;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        .cities-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 35px;
+            max-width: 1200px;
+            margin: 20px auto 60px;
+            padding: 0 20px;
+        }
+        .city-article {
+            background: rgba(20, 20, 24, 0.92);
+            border: 1px solid #333;
+            padding: 20px;
+        }
+        .city-article img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border: 1px solid #444;
+            transition: box-shadow 0.4s ease, filter 0.4s ease, transform 0.4s ease;
+        }
+        /* التفاعل المطلوب: إضاءة خفيفة عند مرور الماوس على الصورة */
+        .city-article img:hover {
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.45), 0 0 40px rgba(217, 4, 41, 0.4);
+            filter: brightness(1.15);
+            transform: scale(1.01);
+        }
+        .city-article h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff4d6d;
+            margin: 15px 0 10px;
+            font-size: 1.4rem;
+        }
+        .city-article p {
+            color: #cccccc;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">01. B.O.W. MARKET</a>
+        <a href="cities.html" class="active">02. OUTBREAK NEWS</a>
+        <a href="targets.html">03. HOSTILE TARGETS</a>
+        <a href="weapons.html">04. LEON'S ARSENAL</a>
+    </nav>
+
+    <div class="news-ticker">BREAKING NEWS: QUARANTINE PROTOCOLS ENFORCED ACROSS MULTIPLE SECTORS</div>
+
+    <header>
+        <h1>OUTBREAK ARCHIVES</h1>
+    </header>
+
+    <div class="cities-container">
+        <div class="city-article">
+            <img src="city1.jpg" alt="Raccoon City">
+            <h2>RACCOON CITY // GROUND ZERO</h2>
+            <p>Former home of Umbrella's secret underground NEST facility. Completely overrun by the T-Virus outbreak in September 1998, resulting in total sterilization via thermobaric missile strike.</p>
+        </div>
+
+        <div class="city-article">
+            <img src="city2.jpg" alt="Tall Oaks">
+            <h2>TALL OAKS // C-VIRUS INCIDENT</h2>
+            <p>Site of a massive bioterrorist attack during a presidential address. Over 90% of the population mutated rapidly following airborne gas deployment across the metropolitan district.</p>
+        </div>
+
+        <div class="city-article">
+            <img src="city3.jpg" alt="Lanshiang">
+            <h2>LANSHIANG // COASTAL SIEGE</h2>
+            <p>A major coastal metropolis plunged into chaos after Neo-Umbrella unleashed bio-organic weapons and Haos prototypes across densely populated districts.</p>
+        </div>
+    </div>
+
+</body>
+</html>

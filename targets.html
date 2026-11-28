@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UMBRELLA INTEL | Hostile Targets</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Share+Tech+Mono&display=swap');
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: linear-gradient(rgba(15, 5, 8, 0.88), rgba(10, 10, 12, 0.94)), url('bg_targets.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            font-family: 'Share Tech Mono', monospace;
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            border-bottom: 2px solid #d90429;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            padding: 8px 15px;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a.active {
+            border: 1px solid #d90429;
+            background: rgba(217, 4, 41, 0.2);
+            color: #ff4d6d;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8rem;
+            color: #d90429;
+            letter-spacing: 5px;
+        }
+        .targets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            max-width: 1250px;
+            margin: 20px auto 60px;
+            padding: 0 20px;
+        }
+        .target-card {
+            background: rgba(22, 16, 18, 0.92);
+            border: 1px solid #590d22;
+            padding: 18px;
+            text-align: center;
+        }
+        .target-card img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            border: 2px solid #333;
+            transition: 0.4s ease;
+        }
+        /* إضاءة وتوهج عند تأشير الماوس على كل صورة */
+        .target-card img:hover {
+            box-shadow: 0 0 30px rgba(255, 77, 109, 0.8), 0 0 60px rgba(255, 255, 255, 0.35);
+            border-color: #ff4d6d;
+            filter: brightness(1.18);
+        }
+        .status-badge {
+            display: inline-block;
+            background: #d90429;
+            padding: 4px 10px;
+            font-size: 12px;
+            margin-top: 12px;
+            letter-spacing: 2px;
+        }
+        .target-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            margin: 10px 0;
+            color: #ffccd5;
+        }
+        .target-card p {
+            color: #ddd;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">01. B.O.W. MARKET</a>
+        <a href="cities.html">02. OUTBREAK NEWS</a>
+        <a href="targets.html" class="active">03. HOSTILE TARGETS</a>
+        <a href="weapons.html">04. LEON'S ARSENAL</a>
+    </nav>
+
+    <header>
+        <h1>ENEMY DOSSIERS // MOST WANTED</h1>
+    </header>
+
+    <div class="targets-grid">
+        <!-- الصورة الأولى: ليون وشعره -->
+        <div class="target-card">
+            <img src="leon_hair.jpg" alt="Leon Kennedy">
+            <span class="status-badge">PUBLIC ENEMY #1</span>
+            <h3>LEON S. KENNEDY</h3>
+            <p>"Walking around thinking he is Superman, with his hair drenched in three jars of Vaseline oil."</p>
+        </div>
+
+        <!-- الصورة الثانية: آشلي / الفتاة التي معه -->
+        <div class="target-card">
+            <img src="ashley.jpg" alt="The Companion">
+            <span class="status-badge">ANNOYANCE LEVEL: MAX</span>
+            <h3>THE COMPANION</h3>
+            <p>"This girl acts like she is stuck in a Mario game—getting kidnapped every five minutes with zero charisma."</p>
+        </div>
+
+        <!-- الصورة الثالثة: ليون وهو مريض -->
+        <div class="target-card">
+            <img src="leon_sick.jpg" alt="Infected Leon">
+            <span class="status-badge">CRITICAL CONDITION</span>
+            <h3>SUBJECT: INFECTED</h3>
+            <p>"Finally, the writer stopped giving him plot armor—looks like he is finally saying goodbye."</p>
+        </div>
+
+        <!-- الصورة الرابعة: إيدا ذات اللباس الأحمر -->
+        <div class="target-card">
+            <img src="ada_red.jpg" alt="Woman in Red">
+            <span class="status-badge">PLOT ARMOR: UNLIMITED</span>
+            <h3>THE WOMAN IN RED</h3>
+            <p>"The writer's favorite character—no matter how impossible the situation, the script always saves her."</p>
+        </div>
+    </div>
+
+</body>
+</html>
